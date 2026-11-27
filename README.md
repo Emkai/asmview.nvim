@@ -1,6 +1,7 @@
 # asmview.nvim
 
 Side-by-side assembly view for C, C++ and Go. Compiles locally and highlights the assembly for the source line under the cursor (and the other way round).
+<img width="1271" height="689" alt="image" src="https://github.com/user-attachments/assets/6d55c7c5-085f-42b8-b231-df599bff0747" />
 
 ## Install (lazy.nvim)
 
